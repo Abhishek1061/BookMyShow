@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/Full Stack BookMyShow Project.iml" filepath="$PROJECT_DIR$/.idea/Full Stack BookMyShow Project.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Bankend/api-gateway/api-gateway.iml" filepath="$PROJECT_DIR$/Bankend/api-gateway/api-gateway.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Bankend/booking-service/booking-service.iml" filepath="$PROJECT_DIR$/Bankend/booking-service/booking-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Bankend/movie-service/movie-service.iml" filepath="$PROJECT_DIR$/Bankend/movie-service/movie-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Bankend/notification-service/notification-service.iml" filepath="$PROJECT_DIR$/Bankend/notification-service/notification-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Bankend/payment-service/payment-service.iml" filepath="$PROJECT_DIR$/Bankend/payment-service/payment-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Bankend/seat-service/seat-service.iml" filepath="$PROJECT_DIR$/Bankend/seat-service/seat-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Bankend/user-service/user-service.iml" filepath="$PROJECT_DIR$/Bankend/user-service/user-service.iml" />
+    </modules>
+  </component>
+</project>
