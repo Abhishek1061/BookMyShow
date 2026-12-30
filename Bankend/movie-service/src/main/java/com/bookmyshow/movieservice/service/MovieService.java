@@ -3,6 +3,7 @@ package com.bookmyshow.movieservice.service;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.springframework.cache.annotation.Cacheable;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 
@@ -24,6 +25,7 @@ public class MovieService {
     private final MovieRepository movieRepository;
     private final ShowRepository showRepository;
 
+    @Cacheable("movies")
     public List<Movie> getAllMovies() {
         log.info("Fetching all movies");
         return movieRepository.findAll();
@@ -35,6 +37,7 @@ public class MovieService {
                 .orElseThrow(() -> new ApiException(HttpStatus.NOT_FOUND, "Movie not found with ID: " + id));
     }
 
+    @Cacheable(value = "movieShows", key = "#movieId")
     public List<ShowResponse> getShowsForMovie(Long movieId) {
        return new ArrayList<>(showRepository.findByMovieIdOrderByShowTime(movieId)
                 .stream().map(this::mapToShowResponse).toList());        

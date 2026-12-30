@@ -1,5 +1,6 @@
 package com.bookmyshow.movieservice.dto;
 
+import java.io.Serializable;
 import java.math.BigDecimal;
 
 import lombok.AllArgsConstructor;
@@ -9,7 +10,7 @@ import lombok.NoArgsConstructor;
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
-public class ShowResponse {
+public class ShowResponse implements Serializable {
 
     private Long showId;
     private Long movieId;
