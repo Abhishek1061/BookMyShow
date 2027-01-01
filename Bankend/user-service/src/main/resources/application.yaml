@@ -2,7 +2,7 @@ spring:
   application:
     name: user-service
   datasource:
-    url: jdbc:mysql://localhost6/user_db?createDatabaseIfNotExist=true
+    url: jdbc:mysql://localhost/user_db?createDatabaseIfNotExist=true
     username: root
     password: Abhi@1061
     driver-class-name: com.mysql.cj.jdbc.Driver
