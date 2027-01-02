@@ -81,7 +81,7 @@ public class SeatService {
             }
         }
 
-        log.info("User {} holds seats  {} fro show {}", request.getUserId(), locked,  request.getShowId()); 
+        log.info("User {} holds seats  {} for show {}", request.getUserId(), locked,  request.getShowId()); 
         locked.forEach(s -> eventPublisher.publishEvent(new SeatChangedEvent(request.getShowId(), s, "HELD")));
         
     }

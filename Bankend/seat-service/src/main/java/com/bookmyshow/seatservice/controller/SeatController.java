@@ -26,7 +26,7 @@ public class SeatController {
 
     @GetMapping("/show/{showId}")
     public List<SeatResponse> getSeats(@PathVariable Long showId){
-        return  seatService.getSeats(showId);
+        return seatService.getSeats(showId);
     } 
 
     @PostMapping("/internal/hold")
